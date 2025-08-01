@@ -1,0 +1,83 @@
+/* Base Styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0c0c0c;
+  color: #fff;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #ff5f6d, #ffc371);
+  text-align: center;
+  padding: 30px 20px;
+}
+header h1 {
+  margin: 0;
+  font-size: 3rem;
+  text-shadow: 2px 2px #000;
+}
+header p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+}
+
+/* Product Section */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  padding: 40px 20px;
+}
+.product {
+  background: #1e1e1e;
+  border: 2px solid #ff6600;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(255, 102, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+.product:hover {
+  transform: translateY(-5px);
+}
+.product h2 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+.product img {
+  width: 120px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 2px solid #ff6600;
+}
+code {
+  background: #333;
+  padding: 3px 6px;
+  border-radius: 6px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  margin-top: 12px;
+  background: #ff6600;
+  color: #fff;
+  padding: 10px 16px;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+.btn:hover {
+  background: #e25500;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  color: #888;
+}
